@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of John Doe, a Full-Stack Web Developer and UI/UX Designer specializing in building high-converting, stunning websites.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="John Doe | Full-Stack Developer & UI/UX Designer">
+    <meta property="og:description" content="I build fast, beautiful websites that convert visitors into clients. Explore my portfolio.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1200&h=630&q=80">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="John Doe | Full-Stack Developer & UI/UX Designer">
+    <meta property="twitter:description" content="I build fast, beautiful websites that convert visitors into clients. Explore my portfolio.">
+    <script src="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <title>VicWeb | Full-Stack Developer </title>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="./css/animations.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo" aria-label="John Doe Home">
+                <span class="logo-badge">VW</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#contact" class="btn btn-primary nav-cta">Hire Me</a>
+            </nav>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-mesh"></div>
+            <div class="container hero-container">
+                <div class="hero-content reveal-fade-left">
+                    <h1 class="hero-title">
+                        Hi, I'm Victor <br>
+                        <span class="typewriter" id="typewriter" data-words='["Web Developer", "UI/UX Designer", ""]'></span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        I build fast, responsive, beautiful, and highly optimized websites that convert cold visitors into high-paying clients. 
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                </div>
+                <div class="hero-visual reveal-fade-right">
+                    <div class="profile-wrapper">
+                        <div class="profile-placeholder">
+                            <img src="images/vic.png" alt="Victor Portrait" loading="eager">
+                        </div>
+                        <div class="floating-badge badge-1">
+                            <span class="badge-number">2+</span>
+                            <span class="badge-text">Years Exp</span>
+                        </div>
+                        <div class="floating-badge badge-2">
+                            <span class="badge-number">10+</span>
+                            <span class="badge-text">Projects Done</span>
+                        </div>
+                        <div class="floating-badge badge-3">
+                            <span class="badge-number">100%</span>
+                            <span class="badge-text">Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about-section section-padding">
+            <div class="container about-container">
+                <div class="about-visual reveal-fade-left">
+                    <div class="about-img-frame">
+                        <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=600&h=700&q=80" alt="John working in a modern office setup" loading="lazy">
+                        <div class="stats-overlay-card glass-card">
+                            <div class="stat-item">
+                                <h3>99%</h3>
+                                <p>Success Rate</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3>24H</h3>
+                                <p>Response Time</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content reveal-fade-right">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="section-desc">
+                       I'm a passionate web  developer focused on building modern, responsive, and high-converting websites that help business grow online. I specialize in creating clean user interfaces, smooth user experiences, and scalable web solutions using modern web technologies. With a strong eye for design and attention to details, I combine creativity with functionality to deliver websites that are both visually imperssive and conversion-focused. I enjoy turning ideas into real digital, experiences that are fast, accessible, and user-friendly across all devices. 
+                    </p>
+                    <ul class="strengths-list">
+                        <li>
+                            <span class="strength-icon">✓</span>
+                            <div><strong>Responsive Web Design:</strong> Building fully responsive website that works smoothly across mobile, tablet, and desktop devices.</div>
+                        </li>
+                        <li>
+                            <span class="strength-icon">✓</span>
+                            <div><strong>Clean Frontend Development:</strong> Creating modern user interfsces using HTML, CSS, and JavaScript with clean and organized code.</div>
+                        </li>
+                        <li>
+                            <span class="strength-icon">✓</span>
+                            <div><strong>Interactive User Experience:</strong> Adding smooth animations, transitions, and interactive features to improve user engagement.</div>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary" style="margin-top: 1.5rem;">Let's Talk</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div style="text-align: center; margin-bottom: 4rem;" class="reveal-fade-up">
+                    <h2 class="section-title">My Toolkit</h2>
+                    <p class="section-subtitle">The tech, platforms, and strategies I deploy to make ideas tangible.</p>
+                </div>
+                
+                <div class="skills-grid">
+                    <div class="skills-category-card glass-card reveal-fade-left">
+                        <h3>Technical Skills</h3>
+                        <div class="skills-list">
+                            <div class="skill-progress-wrapper" data-percentage="95">
+                                <div class="skill-info">
+                                    <span>HTML5 / CSS3 & Semantics</span>
+                                    <span class="skill-percentage">0%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill"></div>
+                                </div>
+                            </div>
+                            <div class="skill-progress-wrapper" data-percentage="90">
+                                <div class="skill-info">
+                                    <span>Vanilla JavaScript (ES6+)</span>
+                                    <span class="skill-percentage">0%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill"></div>
+                                </div>
+                            </div>
+                            <div class="skill-progress-wrapper" data-percentage="85">
+                                <div class="skill-info">
+                                    <span></span>
+                                    <span class="skill-percentage"></span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill"></div>
+                                </div>
+                            </div>
+                            <div class="skill-progress-wrapper" data-percentage="80">
+                                <div class="skill-info">
+                                    <span></span>
+                                    <span class="skill-percentage"></span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-category-card glass-card reveal-fade-right">
+                        <h3>Tools & Platforms</h3>
+                        <div class="skills-list">
+                            <div class="skill-progress-wrapper" data-percentage="92">
+                                <div class="skill-info">
+                                    <span>Vercel</span>
+                                    <span class="skill-percentage">0%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill"></div>
+                                </div>
+                            </div>
+                            <div class="skill-progress-wrapper" data-percentage="88">
+                                <div class="skill-info">
+                                    <span>Git / GitHub Workflows</span>
+                                    <span class="skill-percentage">0%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill"></div>
+                                </div>
+                            </div>
+                            <div class="skill-progress-wrapper" data-percentage="85">
+                                <div class="skill-info">
+                                    <span>Claude</span>
+                                    <span class="skill-percentage">0%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill"></div>
+                                </div>
+                            </div>
+                            <div class="skill-progress-wrapper" data-percentage="90">
+                                <div class="skill-info">
+                                    <span></span>
+                                    <span class="skill-percentage">0%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+ </section>
+
+        <!-- TESTIMONIALS SECTION -->
+        <section id="testimonials" class="testimonials-section section-padding">
+            <div class="container">
+                <div style="text-align: center; margin-bottom: 4rem;" class="reveal-fade-up">
+                    <h2 class="section-title">Client Success Stories</h2>
+                    <p class="section-subtitle">Read firsthand reviews from industry partners who achieved measurable conversions.</p>
+                </div>
+
+                <div class="carousel-container reveal-fade-up">
+                    <div class="carousel-track-wrapper">
+                        <div class="carousel-track" id="carousel-track">
+                            <!-- Card 1 -->
+                            <div class="testimonial-card glass-card">
+                                <div class="star-rating">★★★★★</div>
+                                <blockquote class="testimonial-quote">"John didn't just build a portfolio; he completely engineered a customer conversion pipeline. Our site sign-ups spiked by nearly 25% within weeks of migrating over to his custom code infrastructure."</blockquote>
+                                <div class="client-info">
+                                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=80&h=80&q=80" alt="Sarah Jenkins Avatar" class="client-avatar" loading="lazy">
+                                    <div>
+                                        <cite class="client-name">Sarah Jenkins</cite>
+                                        <p class="client-role">VP of Product, CloudScale</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Card 2 -->
+                            <div class="testimonial-card glass-card">
+                                <div class="star-rating">★★★★★</div>
+                                <blockquote class="testimonial-quote">"His understanding of visual hierarchy combined with lightning-fast performance execution was unbelievable. The clean vanilla architecture outpaced our old system instantly."</blockquote>
+                                <div class="client-info">
+                                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=80&h=80&q=80" alt="Marcus Vance Avatar" class="client-avatar" loading="lazy">
+                                    <div>
+                                        <cite class="client-name">Marcus Vance</cite>
+                                        <p class="client-role">Founder, Nexus Media</p>
+                                    </div>
+                                end
+                                </div>
+                            </div>
+                            
+                          
+                            <!-- Card 4 -->
+                            <div class="testimonial-card glass-card">
+                                <div class="star-rating">★★★★★</div>
+                                <blockquote class="testimonial-quote">"Working with John felt collaborative from start to finish. He translates complex design parameters perfectly into fast semantic code. Our conversion rates are up across the board."</blockquote>
+                                <div class="client-info">
+                                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&h=80&q=80" alt="David Koechner Avatar" class="client-avatar" loading="lazy">
+                                    <div>
+                                        <cite class="client-name">David Koechner</cite>
+                                        <p class="client-role">Growth Lead, FinTech Solutions</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Controls -->
+                    <button class="carousel-btn btn-prev" id="carousel-prev" aria-label="Previous Testimonial">‹</button>
+                    <button class="carousel-btn btn-next" id="carousel-next" aria-label="Next Testimonial">›</button>
+
+                    <!-- Indicators -->
+                    <div class="carousel-dots" id="carousel-dots"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container contact-container">
+                <div class="contact-info-panel reveal-fade-left">
+                    <h2 class="section-title">Let's Launch Your Project</h2>
+                    <p class="contact-subtitle-text">Have an amazing business, structural product idea, or need something to be corrected? Contact me.</p>
+                    
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <span class="detail-icon">✉</span>
+                            <div>
+                                <h4>Email Me Directly</h4>
+                                <a href="mailto:victorudom58@gmail.com">victorudom58@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon">☎</span>
+                            <div>
+                                <h4>Call / Signal Messenger</h4>
+                                <a href="tel:+2348062973751">+234 8062973751</a>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon">📍</span>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Bishops court, Ama wire - Owerri, Imo state.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links-wrapper">
+                        <!-- GitHub -->
+                     <a href="https://github.com/dumzday45" class="social-icon" target="_blank" aria-label="GitHub">
+    <i class="fab fa-github"></i>
+</a>
+                       <a href="https://wa.me/2348062973751" class="social-icon" target="_blank" aria-label="WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<a href="https://www.tiktok.com/@dumzday20" class="social-icon" target="_blank" aria-label="TikTok">
+    <i class="fa-brands fa-tiktok"></i>
+</a>
+                        
+                
+                    </div>
+                </div>
+
+                <div class="contact-form-panel glass-card reveal-fade-right">
+                    <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+                        <input type="hidden" name="access_key" value="adf6f241-1341-4a5b-b348-a90521081ceb">
+                        <div class="form-group">
+                            <label for="form-name">Your Full Name</label>
+                            <input type="text" id="form-name" name="name" placeholder="enter your name" required>
+                            <span class="error-msg" id="error-name">Name is required.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email">Your Email</label>
+                            <input type="email" id="form-email" name="email" placeholder="email@gmail.com" required>
+                            <span class="error-msg" id="error-email">Please enter a valid business email.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-subject">Subject</label>
+                            <input type="text" id="form-subject" name="subject" placeholder="Project Partnership Proposal" required>
+                            <span class="error-msg" id="error-subject">Subject is required.</span>
+                        </div>
+                        <div class="form-group">
+                            <div class="label-wrapper">
+                                <label for="form-message"> Message</label>
+                                <span class="char-counter" id="char-counter">0 / 1000</span>
+                            </div>
+                            <textarea id="form-message" name="message" rows="5" placeholder="Describe the metrics, timeline, and goals for the project..." required></textarea>
+                            <span class="error-msg" id="error-message">Message must be between 10 and 1000 characters.</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full" id="form-submit">
+                            <span>Send Message</span>
+                        </button>
+
+                        <div class="form-status-msg success" id="form-success">✓ Form submitted successfully! I'll follow up within 24 hours.</div>
+                        <div class="form-status-msg error" id="form-general-error">✕ Submission failed. Please fix structural errors and submit again.</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <span class="logo-badge">VW</span>
+                <p class="footer-tagline">Building lightning-fast, modern web platforms specifically to optimize more on people businsses.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 VicWeb. Website you can trust.</p>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button class="back-to-top" id="back-to-top" aria-label="Scroll back to top of page">↑</button>
+
+    <!-- Scripts -->
+    <script src="./js/typed.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
